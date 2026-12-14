@@ -1,4 +1,6 @@
-// Game data, copied unchanged from the #game-data JSON in docs/handoff.html.
+// Game data, copied from the #game-data JSON in docs/handoff.html.
+// One change since: the camel bowl's accession number (64.259, from the Met's
+// collection record) replaces the handoff's "see Met page".
 // Do not add historical claims here; leave a TODO(history) comment instead.
 export default {
   "title": "Riḥla 983",
@@ -167,7 +169,7 @@ export default {
       "title": "Luster Bowl with Four Camels",
       "date": "10th century",
       "place": "Attributed to Iraq",
-      "accession": "see Met page",
+      "accession": "64.259",
       "url": "https://www.metmuseum.org/art/collection/search/451768",
       "where": "The Met Fifth Avenue, Gallery 451",
       "facts": [
